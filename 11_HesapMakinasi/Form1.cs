@@ -10,11 +10,17 @@ using System.Windows.Forms;
 
 namespace HesapMakinasi
 {
-    public partial class Form1 : Form
+    public partial class HesapMakinesi : Form
     {
-        public Form1()
+        public HesapMakinesi()
         {
             InitializeComponent();
+        }
+
+        private void bHesapla_Click(object sender, EventArgs e)
+        {
+            // double sayi1 = tbSayi1.Text;
+            // double sayi2 = tbSayi2.Text;
         }
     }
 }

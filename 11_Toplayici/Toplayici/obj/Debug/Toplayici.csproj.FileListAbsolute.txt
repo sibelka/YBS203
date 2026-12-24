@@ -1,0 +1,10 @@
+C:\Users\Sibel\source\repos\Toplayici\Toplayici\bin\Debug\Toplayici.exe.config
+C:\Users\Sibel\source\repos\Toplayici\Toplayici\bin\Debug\Toplayici.exe
+C:\Users\Sibel\source\repos\Toplayici\Toplayici\bin\Debug\Toplayici.pdb
+C:\Users\Sibel\source\repos\Toplayici\Toplayici\obj\Debug\Toplayici.csproj.AssemblyReference.cache
+C:\Users\Sibel\source\repos\Toplayici\Toplayici\obj\Debug\Toplayici.Form1.resources
+C:\Users\Sibel\source\repos\Toplayici\Toplayici\obj\Debug\Toplayici.Properties.Resources.resources
+C:\Users\Sibel\source\repos\Toplayici\Toplayici\obj\Debug\Toplayici.csproj.GenerateResource.cache
+C:\Users\Sibel\source\repos\Toplayici\Toplayici\obj\Debug\Toplayici.csproj.CoreCompileInputs.cache
+C:\Users\Sibel\source\repos\Toplayici\Toplayici\obj\Debug\Toplayici.exe
+C:\Users\Sibel\source\repos\Toplayici\Toplayici\obj\Debug\Toplayici.pdb
